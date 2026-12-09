@@ -1,0 +1,24 @@
+{
+ "run": "transfer_frozen",
+ "config": {
+  "epochs": 3,
+  "batch_size": 64,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": true
+ },
+ "params": 2266951,
+ "train_min": 13.900622415542603,
+ "best_epoch": 3,
+ "val": {
+  "accuracy": 0.4521072796934866,
+  "macro_f1": 0.36583049677786267,
+  "top5": 0.9592476489028213
+ },
+ "test": {
+  "accuracy": 0.455001393145723,
+  "macro_f1": 0.367882149780995,
+  "top5": 0.9579269991641126
+ }
+}

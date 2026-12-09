@@ -1,0 +1,26 @@
+{
+ "run": "custom_relu_ce",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": false,
+  "act": "relu",
+  "res_se": true
+ },
+ "params": 669541,
+ "train_min": 24.549216763178507,
+ "best_epoch": 13,
+ "val": {
+  "accuracy": 0.6008359456635318,
+  "macro_f1": 0.5351579535813143,
+  "top5": 0.9825844653430861
+ },
+ "test": {
+  "accuracy": 0.606993591529674,
+  "macro_f1": 0.5448272358358623,
+  "top5": 0.9849540261911396
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "run": "baseline_cnn",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": false,
+  "transfer": false,
+  "act": "relu",
+  "res_se": false
+ },
+ "params": 662815,
+ "train_min": 24.544310267766317,
+ "best_epoch": 15,
+ "val": {
+  "accuracy": 0.632183908045977,
+  "macro_f1": 0.6008652255757081,
+  "top5": 0.9846743295019157
+ },
+ "test": {
+  "accuracy": 0.6326274728336584,
+  "macro_f1": 0.5986791708505501,
+  "top5": 0.985650599052661
+ }
+}

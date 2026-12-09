@@ -1,0 +1,25 @@
+{
+ "run": "transfer_finetune",
+ "config": {
+  "epochs": 3,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": true,
+  "finetune": true
+ },
+ "params": 2266951,
+ "train_min": 17.237155870596567,
+ "best_epoch": 3,
+ "val": {
+  "accuracy": 0.5889933820968304,
+  "macro_f1": 0.4948174345610609,
+  "top5": 0.9839777081156391
+ },
+ "test": {
+  "accuracy": 0.5838673725271664,
+  "macro_f1": 0.49183667605257547,
+  "top5": 0.983560880468097
+ }
+}

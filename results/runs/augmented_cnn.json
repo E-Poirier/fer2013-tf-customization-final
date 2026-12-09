@@ -1,0 +1,26 @@
+{
+ "run": "augmented_cnn",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": false,
+  "act": "relu",
+  "res_se": false
+ },
+ "params": 662815,
+ "train_min": 21.5696027358373,
+ "best_epoch": 13,
+ "val": {
+  "accuracy": 0.6126785092302334,
+  "macro_f1": 0.5398733578690722,
+  "top5": 0.9853709508881923
+ },
+ "test": {
+  "accuracy": 0.6068542769573697,
+  "macro_f1": 0.5398159332147873,
+  "top5": 0.9863471719141822
+ }
+}

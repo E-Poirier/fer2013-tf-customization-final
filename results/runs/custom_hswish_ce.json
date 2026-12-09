@@ -1,0 +1,26 @@
+{
+ "run": "custom_hswish_ce",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": false,
+  "act": "hswish",
+  "res_se": true
+ },
+ "params": 669541,
+ "train_min": 26.86293106476466,
+ "best_epoch": 13,
+ "val": {
+  "accuracy": 0.6189481017067224,
+  "macro_f1": 0.5720006576992777,
+  "top5": 0.9853709508881923
+ },
+ "test": {
+  "accuracy": 0.6145165784341042,
+  "macro_f1": 0.5532098850808028,
+  "top5": 0.9838395096127055
+ }
+}

@@ -1,0 +1,10 @@
+tensorflow>=2.13
+tensorflow-addons; python_version < "3.12"   # end-of-life, not imported; no wheels for Python >= 3.12
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+tensorboard
+pytest

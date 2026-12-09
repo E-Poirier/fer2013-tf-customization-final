@@ -1,0 +1,26 @@
+{
+ "run": "custom_swish_focal",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "focal",
+  "augment": true,
+  "transfer": false,
+  "act": "swish",
+  "res_se": true
+ },
+ "params": 669541,
+ "train_min": 28.287521251042683,
+ "best_epoch": 13,
+ "val": {
+  "accuracy": 0.6112852664576802,
+  "macro_f1": 0.5602562008041454,
+  "top5": 0.9829327760362243
+ },
+ "test": {
+  "accuracy": 0.6150738367233213,
+  "macro_f1": 0.561725323673968,
+  "top5": 0.985650599052661
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "run": "plain_swish_ce",
+ "config": {
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.001,
+  "loss": "ce",
+  "augment": true,
+  "transfer": false,
+  "act": "swish",
+  "res_se": false
+ },
+ "params": 662815,
+ "train_min": 24.228904314835866,
+ "best_epoch": 13,
+ "val": {
+  "accuracy": 0.6168582375478927,
+  "macro_f1": 0.5582351286851366,
+  "top5": 0.9843260188087775
+ },
+ "test": {
+  "accuracy": 0.6150738367233213,
+  "macro_f1": 0.5500151182843644,
+  "top5": 0.9859292281972695
+ }
+}
